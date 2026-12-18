@@ -1,0 +1,6 @@
+/* Decorative circles sit behind the brand message. */
+.brand-card > :not(.orb) { position: relative; z-index: 1; }
+.brand-card .orb { z-index: 0; }
+.brand-card .two {
+  box-shadow: inset 20px 18px 28px rgba(255,255,255,.18), inset -22px -20px 32px rgba(136,68,17,.19), 0 18px 30px rgba(8,35,27,.26);
+}
